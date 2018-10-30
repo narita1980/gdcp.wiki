@@ -1,5 +1,13 @@
 Welcome to the gdcp wiki!
 
+# 使い方
+
+1. 「Step 1: Turn on the Drive API」 を実行し、credentials.jsonを作成する
+
+https://developers.google.com/drive/api/v3/quickstart/java
+
+2. 以下コマンドを実行する
+
 ```
 sh gdcp <<コピー元フォルダID>> <<コピー先フォルダID>>
 ```
