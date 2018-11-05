@@ -6,6 +6,12 @@ Welcome to the gdcp wiki!
 
 https://developers.google.com/drive/api/v3/quickstart/java
 
+2. resourcesフォルダを作成し、credentials.jsonを格納する
+```
+mkdir gdcp/src/main/resources
+mv credentials.jso gdcp/src/main/resources
+```
+
 2. 以下コマンドを実行する
 
 ```
