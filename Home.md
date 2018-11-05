@@ -12,7 +12,7 @@ mkdir gdcp/src/main/resources
 mv credentials.jso gdcp/src/main/resources
 ```
 
-2. 以下コマンドを実行する
+3. 以下コマンドを実行する
 
 ```
 sh gdcp <<コピー元フォルダID>> <<コピー先フォルダID>>
