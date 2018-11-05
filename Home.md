@@ -9,7 +9,7 @@ https://developers.google.com/drive/api/v3/quickstart/java
 2. resourcesフォルダを作成し、credentials.jsonを格納する
 ```
 mkdir gdcp/src/main/resources
-mv credentials.jso gdcp/src/main/resources
+mv credentials.json gdcp/src/main/resources
 ```
 
 3. 以下コマンドを実行する
