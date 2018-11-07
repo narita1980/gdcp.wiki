@@ -12,7 +12,12 @@ mkdir gdcp/src/main/resources
 mv credentials.json gdcp/src/main/resources
 ```
 
-3. 以下コマンドを実行する
+3. 初回のみログファイルを作成する
+```
+touch gdcp/result.tsv
+```
+
+4. 以下コマンドを実行する
 
 ```
 sh gdcp <<コピー元フォルダID>> <<コピー先フォルダID>>
